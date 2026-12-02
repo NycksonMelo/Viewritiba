@@ -228,3 +228,72 @@
 #lista .btn-detalhes:hover {
     background: rgba(233, 95, 71, 0.18);
 }
+
+/* ===== Tema escuro (alternado por js/tema.js) ===== */
+html[data-theme="escuro"] .event-details-modal {
+    border: 1px solid #383c48;
+    color: #eceef2;
+    background: #252831;
+}
+html[data-theme="escuro"] .event-details-modal::backdrop {
+    background: rgba(21, 22, 28, 0.62);
+}
+html[data-theme="escuro"] .event-details-eyebrow {
+    color: #c64d32;
+}
+html[data-theme="escuro"] .event-details-close {
+    border: 0;
+    color: #a9adb8;
+    background: #1b1d24;
+}
+html[data-theme="escuro"] .event-details-close:hover, html[data-theme="escuro"] .event-details-close:focus-visible {
+    color: #e88f7d;
+    background: #452c21;
+}
+html[data-theme="escuro"] .event-details-modal h2 {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .event-details-description {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .event-details-info > div {
+    border: 1px solid #383c48;
+    background: #1b1d24;
+}
+html[data-theme="escuro"] .event-details-info dt {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .event-details-info dd {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .event-details-actions {
+    border-top: 1px solid #383c48;
+}
+html[data-theme="escuro"] .event-details-visit, html[data-theme="escuro"] .event-details-comments, html[data-theme="escuro"] .event-details-share, html[data-theme="escuro"] .event-details-dismiss {
+    border: 0;
+}
+html[data-theme="escuro"] .event-details-visit, html[data-theme="escuro"] .event-details-comments, html[data-theme="escuro"] .event-details-share {
+    color: #fff;
+}
+html[data-theme="escuro"] .event-details-visit, html[data-theme="escuro"] .event-details-comments, html[data-theme="escuro"] .event-details-share {
+    background: #c64d32;
+}
+html[data-theme="escuro"] .event-details-visit:hover, html[data-theme="escuro"] .event-details-comments:hover, html[data-theme="escuro"] .event-details-share:hover {
+    color: #fff;
+    background: #a83e28;
+}
+html[data-theme="escuro"] .event-details-dismiss {
+    color: #eceef2;
+    background: #2f333e;
+}
+html[data-theme="escuro"] .event-details-dismiss:hover {
+    background: #3c302a;
+}
+html[data-theme="escuro"] #lista .btn-detalhes {
+    border: 0;
+    color: #e88f7d;
+    background: rgba(233, 95, 71, 0.1);
+}
+html[data-theme="escuro"] #lista .btn-detalhes:hover {
+    background: rgba(233, 95, 71, 0.18);
+}

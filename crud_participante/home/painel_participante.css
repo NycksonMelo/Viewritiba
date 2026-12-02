@@ -162,3 +162,51 @@
         gap: .75rem;
     }
 }
+
+/* ===== Tema escuro (alternado por js/tema.js) ===== */
+html[data-theme="escuro"] .page-header .brand-link {
+    color: #fff;
+}
+html[data-theme="escuro"] .page-header .brand-link h1 {
+    background: linear-gradient(to right, #ffffff, #ff7a59);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+html[data-theme="escuro"] .page-header .nav-link {
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: rgba(255, 255, 255, 0.08);
+    color: #e4e9e5;
+}
+html[data-theme="escuro"] .page-header .nav-link:hover {
+    border-color: rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.16);
+    color: #fff;
+}
+html[data-theme="escuro"] .page-header .brand-link:focus-visible, html[data-theme="escuro"] .page-header .nav-link:focus-visible {
+    outline: 3px solid #ff9a7c;
+}
+html[data-theme="escuro"] .panel-eyebrow, html[data-theme="escuro"] .panel-card-label {
+    color: #E86A4C;
+}
+html[data-theme="escuro"] .panel-welcome > p:last-child, html[data-theme="escuro"] .panel-card p, html[data-theme="escuro"] .panel-note {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .panel-card {
+    border: 1px solid #383c48;
+    background: #252831;
+    color: #eceef2;
+}
+html[data-theme="escuro"] .panel-card-icon {
+    color: #E86A4C;
+}
+html[data-theme="escuro"] .panel-card-link {
+    color: #C64D32;
+}
+html[data-theme="escuro"] .panel-note strong {
+    color: #eceef2;
+}
+/* Nome na saudação em laranja, nos dois temas */
+#nomeParticipante {
+    color: #ff7a59;
+}

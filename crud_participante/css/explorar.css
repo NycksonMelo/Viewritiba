@@ -198,3 +198,76 @@
     display: block;
     flex: none;
 }
+
+/* ===== Tema escuro (alternado por js/tema.js) ===== */
+html[data-theme="escuro"] #lista-explorar th {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] #lista-explorar td {
+    background: rgba(37, 40, 49, 0.94);
+    color: #eceef2;
+    border-top: 1px solid rgba(56, 60, 72, 0.9);
+    border-bottom: 1px solid rgba(56, 60, 72, 0.9);
+}
+html[data-theme="escuro"] #lista-explorar td:first-child {
+    color: #eceef2;
+    border-left: 1px solid rgba(56, 60, 72, 0.9);
+}
+html[data-theme="escuro"] #lista-explorar td:last-child {
+    border-right: 1px solid rgba(56, 60, 72, 0.9);
+}
+html[data-theme="escuro"] #lista-explorar tr:hover td {
+    background: #1b1d24;
+}
+html[data-theme="escuro"] #mensagem_explorar {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] #lista-explorar a[href*="comentarios"] {
+    background: rgba(55, 65, 81, 0.07);
+    color: #2563eb;
+}
+html[data-theme="escuro"] #lista-explorar a[href*="comentarios"]:hover {
+    background: rgba(55, 65, 81, 0.13);
+}
+html[data-theme="escuro"] #lista-explorar a[onclick*="favoritar"] {
+    background: rgba(233, 95, 71, 0.10);
+    color: #e95f47;
+}
+html[data-theme="escuro"] #lista-explorar a[onclick*="favoritar"]:hover {
+    background: rgba(233, 95, 71, 0.18);
+}
+html[data-theme="escuro"] #lista-explorar a[href*="visualizar_evento"] {
+    background: rgba(233, 95, 71, 0.10);
+    color: #e88f7d;
+}
+html[data-theme="escuro"] #lista-explorar a[href*="visualizar_evento"]:hover {
+    background: rgba(233, 95, 71, 0.18);
+}
+html[data-theme="escuro"] #lista-explorar tr.favoritado td {
+    background: #452c21;
+    border-top-color: #383c48;
+    border-bottom-color: #383c48;
+}
+html[data-theme="escuro"] #lista-explorar tr.favoritado td:first-child {
+    border-left-color: #383c48;
+}
+html[data-theme="escuro"] #lista-explorar tr.favoritado td:last-child {
+    border-right-color: #383c48;
+}
+html[data-theme="escuro"] #lista-explorar tr.favoritado:hover td {
+    background: #452b21;
+}
+html[data-theme="escuro"] .explorar-link-todos {
+    color: #c64d32;
+}
+/* Favoritados no escuro: laranja sólido e mais claro */
+html[data-theme="escuro"] #lista-explorar tr.favoritado td,
+html[data-theme="escuro"] #lista-explorar tr.favoritado:hover td {
+    background: #b8604a;
+    border-color: #ff9a7c;
+    color: #ffffff;
+}
+html[data-theme="escuro"] #lista-explorar tr.favoritado td a {
+    background: #ffe3da;
+    color: #b23c22;
+}

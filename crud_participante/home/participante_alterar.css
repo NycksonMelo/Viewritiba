@@ -127,3 +127,45 @@
         width: 100%;
     }
 }
+
+/* ===== Tema escuro (alternado por js/tema.js) ===== */
+html[data-theme="escuro"] .page-header .nav-link {
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: rgba(255, 255, 255, 0.08);
+    color: #e4e9e5;
+}
+html[data-theme="escuro"] .page-header .nav-link:hover {
+    border-color: rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.16);
+    color: #fff;
+}
+html[data-theme="escuro"] .page-header .nav-link:focus-visible {
+    outline: 3px solid #ff9a7c;
+}
+html[data-theme="escuro"] .edit-card {
+    background: #252831;
+}
+html[data-theme="escuro"] .edit-card .input-readonly {
+    background: #1b1d24;
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .edit-card small, html[data-theme="escuro"] .password-section > p, html[data-theme="escuro"] .danger-zone p {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .password-section {
+    border-top: 1px solid #383c48;
+}
+html[data-theme="escuro"] .btn-cancelar {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .danger-zone {
+    border-top: 1px solid #383c48;
+}
+html[data-theme="escuro"] .btn-danger {
+    border: 0;
+    background: #B42318;
+    color: #FFFFFF;
+}
+html[data-theme="escuro"] .btn-danger:hover {
+    background: #912018;
+}

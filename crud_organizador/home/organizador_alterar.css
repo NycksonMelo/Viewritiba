@@ -730,3 +730,232 @@ textarea {
 .helper-text-status.error {
     color: #DC2626;
 }
+
+/* ===== Tema escuro (alternado por js/tema.js) ===== */
+html[data-theme="escuro"] body {
+    background-color: #1b1d24;
+    color: #eceef2;
+}
+html[data-theme="escuro"] .page-header {
+    background-color: #15161c;
+    color: #FFFFFF;
+}
+html[data-theme="escuro"] .page-header h1 {
+    background: linear-gradient(to right, #ffffff, #FF7A59);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+html[data-theme="escuro"] .nav-link {
+    color: #FFF;
+}
+html[data-theme="escuro"] .nav-link:hover {
+    color: #FF7A59;
+}
+html[data-theme="escuro"] .nav-logout {
+    color: #E86A4C;
+}
+html[data-theme="escuro"] .page-main {
+    background-image: radial-gradient(#15161c 0.5px, transparent 0.5px), radial-gradient(#15161c 0.5px, #1b1d24 0.5px);
+    background-size: 20px 20px;
+    background-position: 0 0, 10px 10px;
+    background-color: #1b1d24;
+}
+html[data-theme="escuro"] .profile-container {
+    background-color: #252831;
+}
+html[data-theme="escuro"] .profile-cover {
+    background: linear-gradient(135deg, #15161c, #FF7A59);
+}
+html[data-theme="escuro"] .avatar-wrapper {
+    border: 4px solid #383c48;
+    background-color: #252831;
+}
+html[data-theme="escuro"] .btn-edit-avatar {
+    background-color: #252831;
+    border: 1px solid #383c48;
+    color: #eceef2;
+}
+html[data-theme="escuro"] .btn-edit-avatar:hover {
+    background-color: #1b1d24;
+    color: #FF7A59;
+}
+html[data-theme="escuro"] .profile-info-display h2 {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .profile-bio {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .profile-tabs {
+    border-bottom: 1px solid #383c48;
+}
+html[data-theme="escuro"] .tab-btn {
+    background: none;
+    border: none;
+    color: #a9adb8;
+    border-bottom: 2px solid transparent;
+}
+html[data-theme="escuro"] .tab-btn:hover {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .tab-btn.active {
+    color: #FF7A59;
+    border-bottom-color: #FF7A59;
+}
+html[data-theme="escuro"] .tooltip-icon {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .input-group input, html[data-theme="escuro"] .input-group textarea {
+    border: 1.5px solid #383c48;
+    background-color: #1b1d24;
+}
+html[data-theme="escuro"] .input-group input:focus, html[data-theme="escuro"] .input-group textarea:focus {
+    outline: none;
+    background-color: #252831;
+    border-color: #FF7A59;
+}
+html[data-theme="escuro"] .input-readonly {
+    background-color: #2f333e !important;
+    color: #a9adb8;
+    border-color: #383c48 !important;
+}
+html[data-theme="escuro"] .badge-verified {
+    background-color: #214535;
+    color: #6bfad5;
+}
+html[data-theme="escuro"] .badge-unverified {
+    background-color: #454221;
+    color: #e9aa7c;
+}
+html[data-theme="escuro"] .btn-primary {
+    background-color: #FF7A59;
+    color: #FFFFFF;
+    border: none;
+}
+html[data-theme="escuro"] .btn-primary:hover {
+    background-color: #E86A4C;
+}
+html[data-theme="escuro"] .btn-secondary {
+    background-color: #1b1d24;
+    color: #eceef2;
+    border: 1px solid #383c48;
+}
+html[data-theme="escuro"] .btn-secondary:hover {
+    background-color: #1b1d24;
+    border-color: #9CA3AF;
+}
+html[data-theme="escuro"] .text-muted {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .alert-info {
+    background-color: #213245;
+    color: #7e9be7;
+    border: 1px solid #383c48;
+}
+html[data-theme="escuro"] .alert-success {
+    background-color: #214535;
+    color: #6bfad5;
+    border: 1px solid #383c48;
+}
+html[data-theme="escuro"] .alert-danger {
+    background-color: #452121;
+    color: #e87d7d;
+    border: 1px solid #383c48;
+}
+html[data-theme="escuro"] .divider {
+    border: 0;
+    background-color: #2f333e;
+}
+html[data-theme="escuro"] .danger-zone {
+    border: 1px solid #383c48;
+    background-color: #1b1d24;
+}
+html[data-theme="escuro"] .danger-title {
+    color: #C81E1E;
+}
+html[data-theme="escuro"] .btn-danger {
+    background-color: #E02424;
+    color: #FFFFFF;
+    border: none;
+}
+html[data-theme="escuro"] .btn-danger:hover {
+    background-color: #C81E1E;
+}
+html[data-theme="escuro"] .modal-backdrop {
+    background-color: rgba(21, 22, 28, 0.5);
+}
+html[data-theme="escuro"] .modal-content {
+    background-color: #252831;
+}
+html[data-theme="escuro"] .modal-header h3 {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .btn-close-modal {
+    background: none;
+    border: none;
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .modal-body p {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .danger-zone {
+    background-color: #1b1d24;
+    border: 1px solid #383c48;
+}
+html[data-theme="escuro"] .danger-title {
+    color: #DC2626;
+}
+html[data-theme="escuro"] .btn-danger {
+    background-color: #DC2626;
+    color: #FFFFFF;
+    border: none;
+}
+html[data-theme="escuro"] .btn-danger:hover {
+    background-color: #B91C1C;
+}
+html[data-theme="escuro"] .modal-header-danger h3 {
+    color: #DC2626;
+}
+html[data-theme="escuro"] .modal-alert-text {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .modal-subtext {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .input-readonly {
+    background-color: #1b1d24 !important;
+    border-color: #383c48 !important;
+    color: #a9adb8 !important;
+}
+html[data-theme="escuro"] .password-change-section {
+    background: #1b1d24;
+    border: 1px solid #383c48;
+}
+html[data-theme="escuro"] .section-subtitle {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .toast {
+    background-color: #15161c;
+    color: #FFF;
+}
+html[data-theme="escuro"] .avatar-initial-box {
+    background: linear-gradient(135deg, #FF7A59 0%, #FFA27B 100%);
+    color: #FFFFFF;
+}
+html[data-theme="escuro"] .btn-secondary-action {
+    background-color: #15161c;
+    color: #FFFFFF;
+    border: none;
+}
+html[data-theme="escuro"] .btn-secondary-action:hover {
+    background-color: #15161c;
+}
+html[data-theme="escuro"] .input-locked {
+    background-color: #1b1d24 !important;
+    border-color: #383c48 !important;
+}
+html[data-theme="escuro"] .helper-text-status.success {
+    color: #6bface;
+}
+html[data-theme="escuro"] .helper-text-status.error {
+    color: #DC2626;
+}

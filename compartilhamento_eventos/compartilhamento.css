@@ -469,3 +469,141 @@ body {
     display: block;
     flex: none;
 }
+
+/* ===== Tema escuro (alternado por js/tema.js) ===== */
+html[data-theme="escuro"] body {
+    background-color: #1b1d24;
+    color: #eceef2;
+}
+html[data-theme="escuro"] header {
+    background-color: #15161c;
+    color: white;
+}
+html[data-theme="escuro"] header nav a {
+    color: #e2e8f0;
+}
+html[data-theme="escuro"] header nav a:hover, html[data-theme="escuro"] header nav a[aria-current="page"] {
+    color: #d9822b;
+}
+html[data-theme="escuro"] .titulo-secao {
+    border-bottom: 2px solid #d9822b;
+}
+html[data-theme="escuro"] .titulo-secao h2 {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .titulo-secao p {
+    color: #a6b0bf;
+}
+html[data-theme="escuro"] .card-recebido {
+    background-color: #252831;
+    border: 1px solid #383c48;
+}
+html[data-theme="escuro"] .bloco-data {
+    background: #15161c;
+    color: #fff;
+}
+html[data-theme="escuro"] .bloco-data .mes {
+    color: #d1a980;
+}
+html[data-theme="escuro"] .info-evento h3 {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .local-evento {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .remetente {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .mensagem-recebida {
+    color: #eceef2;
+    border-left: 3px solid #d9822b;
+}
+html[data-theme="escuro"] .btn-ver-evento {
+    border: 1px solid #d9822b;
+    color: #d9822b;
+}
+html[data-theme="escuro"] .btn-ver-evento:hover {
+    background: #d9822b;
+    color: #fff;
+}
+html[data-theme="escuro"] .btn-ver-evento:focus-visible, html[data-theme="escuro"] header nav a:focus-visible {
+    outline: 2px solid #d9822b;
+}
+html[data-theme="escuro"] .lista-vazia {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .lista-erro {
+    color: #b91c1c;
+}
+html[data-theme="escuro"] .card-recebido {
+    color: #f1f5f9;
+}
+html[data-theme="escuro"] .card-recebido p, html[data-theme="escuro"] .card-recebido span {
+    color: #e2e8f0;
+}
+html[data-theme="escuro"] body {
+    background-color: #1b1d24;
+    color: #eceef2;
+}
+html[data-theme="escuro"] .page-header {
+    background-color: #15161c;
+    color: #ffffff;
+}
+html[data-theme="escuro"] .titulo-secao h2 {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .info-evento h3 {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .info-evento .local-evento, html[data-theme="escuro"] .info-evento .remetente {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .info-evento .mensagem-recebida {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .status-badge {
+    color: #ffffff;
+}
+html[data-theme="escuro"] .info-evento h3 {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .info-evento .local-evento, html[data-theme="escuro"] .info-evento .remetente {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .info-evento .mensagem-recebida {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .info-evento .mensagem-recebida {
+    background-color: #1b1d24;
+    border-left: 3px solid #ff795e;
+    color: #eceef2;
+}
+html[data-theme="escuro"] .btn-favoritar {
+    border: 1px solid #ff795e;
+    background: #252831;
+    color: #e45d42;
+}
+html[data-theme="escuro"] .btn-favoritar:hover:not(:disabled) {
+    background: #452a21;
+}
+html[data-theme="escuro"] .btn-favoritar.favoritado {
+    background: #ff795e;
+    color: #eceef2;
+}
+html[data-theme="escuro"] body {
+    background-color: #1b1d24;
+}
+html[data-theme="escuro"] {
+    background-color: #1b1d24;
+}
+html[data-theme="escuro"] body {
+    background-color: #1b1d24;
+}
+html[data-theme="escuro"] .btn-favoritar.favoritado {
+    background-color: #452a21;
+    border-color: #ff795e;
+    color: #d9573b;
+}
+html[data-theme="escuro"] .btn-favoritar.favoritado:hover:not(:disabled) {
+    background-color: #452a21;
+}

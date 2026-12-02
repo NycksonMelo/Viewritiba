@@ -190,3 +190,81 @@
 .share-enviar:active {
     transform: translateY(0);
 }
+
+/* ===== Tema escuro (alternado por js/tema.js) ===== */
+html[data-theme="escuro"] .share-overlay {
+    background: rgba(21, 22, 28, 0.65);
+}
+html[data-theme="escuro"] .share-box {
+    background: #252831;
+    color: #eceef2;
+}
+html[data-theme="escuro"] .share-box h3 {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .share-opcao {
+    border: 1px solid #383c48;
+    background: #1b1d24;
+    color: #eceef2;
+}
+html[data-theme="escuro"] .share-opcao:hover {
+    background: #453521;
+}
+html[data-theme="escuro"] .share-campo {
+    border: 1px solid #383c48;
+}
+html[data-theme="escuro"] .share-enviar {
+    border: none;
+    background: #d9822b;
+    color: white;
+}
+html[data-theme="escuro"] .share-enviar:hover {
+    background: #b96b20;
+}
+html[data-theme="escuro"] .share-status.erro {
+    color: #b91c1c;
+}
+html[data-theme="escuro"] .share-status.ok {
+    color: #7ce9a5;
+}
+html[data-theme="escuro"] .share-fechar {
+    border: none;
+    background: transparent;
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .share-fechar:hover {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .share-opcao:nth-of-type(1):hover {
+    background: #21452b;
+    color: #7beaa0;
+    border-color: #25d366;
+}
+html[data-theme="escuro"] .share-opcao:nth-of-type(2):hover {
+    background: #213945;
+    color: #168ac0;
+    border-color: #229ed9;
+}
+html[data-theme="escuro"] .share-opcao:nth-of-type(3):hover {
+    background: #452621;
+    color: #d54e3b;
+    border-color: #f4513b;
+}
+html[data-theme="escuro"] .share-opcao:nth-of-type(4):hover {
+    background: #212745;
+    color: #5156a5;
+    border-color: #777cce;
+}
+html[data-theme="escuro"] .share-opcao:nth-of-type(5):hover {
+    background: #1b1d24;
+    color: #eceef2;
+    border-color: #a3a3a3;
+}
+html[data-theme="escuro"] .share-enviar {
+    background: #f4513b;
+    color: #ffffff;
+    border: none;
+}
+html[data-theme="escuro"] .share-enviar:hover {
+    background: #df402c;
+}

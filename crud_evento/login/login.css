@@ -170,3 +170,63 @@ button, input, textarea, select {
     color: var(--bg-header);
     box-shadow: var(--shadow-md), 0 4px 12px rgba(255, 122, 89, 0.2);
 }
+
+/* ===== Tema escuro (alternado por js/tema.js) ===== */
+html[data-theme="escuro"] body {
+    background-color: #1b1d24;
+    color: #eceef2;
+}
+html[data-theme="escuro"] .page-header {
+    background-color: #15161c;
+    color: #FFFFFF;
+}
+html[data-theme="escuro"] .page-header h1 {
+    background: linear-gradient(to right, #ffffff, #FF7A59);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+html[data-theme="escuro"] .page-header p {
+    color: #FF7A59;
+}
+html[data-theme="escuro"] .page-header a {
+    color: rgb(255, 255, 255);
+}
+html[data-theme="escuro"] .page-header a:hover {
+    color: #E86A4C;
+}
+html[data-theme="escuro"] .page-main {
+    background-image: radial-gradient(#15161c 0.5px, transparent 0.5px), radial-gradient(#15161c 0.5px, #1b1d24 0.5px);
+    background-color: #1b1d24;
+}
+html[data-theme="escuro"] .login-shell {
+    background-color: #252831;
+    border: 1px solid rgba(43, 43, 43, 0.04);
+}
+html[data-theme="escuro"] .login-header {
+    border-bottom: 1px solid #383c48;
+}
+html[data-theme="escuro"] .composer-actions input {
+    border: 1px solid #383c48;
+    background-color: #1b1d24;
+    color: #eceef2;
+}
+html[data-theme="escuro"] .composer-actions input:focus {
+    outline: none;
+    background-color: #252831;
+    border-color: #FF7A59;
+}
+html[data-theme="escuro"] .input-group label {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .btn-primary {
+    border: none;
+}
+html[data-theme="escuro"] .btn-primary {
+    background-color: #FF7A59;
+    color: #fdfdfd;
+}
+html[data-theme="escuro"] .btn-primary:hover {
+    background-color: #E86A4C;
+    color: #eceef2;
+}

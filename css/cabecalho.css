@@ -132,3 +132,38 @@ html {
         gap: 0.75rem;
     }
 }
+
+/* ===== Tema escuro (alternado por js/tema.js) ===== */
+html[data-theme="escuro"] .page-header {
+    background-color: #15161c;
+    color: #FFFFFF;
+    border-bottom: none;
+}
+html[data-theme="escuro"] .page-header h1 {
+    background: linear-gradient(to right, #ffffff, #FF7A59);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+html[data-theme="escuro"] .page-header h1::first-letter {
+    color: inherit;
+}
+html[data-theme="escuro"] .page-header .nav-link {
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: rgba(255, 255, 255, 0.08);
+    color: #e4e9e5;
+}
+html[data-theme="escuro"] .page-header .nav-link:hover {
+    border-color: rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.16);
+    color: #fff;
+}
+html[data-theme="escuro"] .page-header .brand-link:focus-visible, html[data-theme="escuro"] .page-header .nav-link:focus-visible {
+    outline: 3px solid #ff9a7c;
+}
+/* Logo sem sublinhado em todas as páginas */
+.page-header a.brand-link,
+.page-header a.brand-link:hover,
+.page-header a.brand-link:focus {
+    text-decoration: none;
+}

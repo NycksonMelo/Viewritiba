@@ -392,3 +392,124 @@ a {
         flex-direction: column;
     }
 }
+
+/* ===== Tema escuro (alternado por js/tema.js) ===== */
+html[data-theme="escuro"] body {
+    background: #1b1d24;
+    color: #eceef2;
+}
+html[data-theme="escuro"] a {
+    color: inherit;
+}
+html[data-theme="escuro"] .site-header {
+    border-bottom: 1px solid #383c48;
+    background: rgba(27, 29, 36, 0.94);
+}
+html[data-theme="escuro"] .brand {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .brand-mark {
+    background: #ed7655;
+    color: #fff;
+}
+html[data-theme="escuro"] .nav-login:hover, html[data-theme="escuro"] .login-note a:hover {
+    color: #d65e40;
+}
+html[data-theme="escuro"] .nav-cta {
+    border: 1px solid #4a4f5c;
+    color: #eceef2;
+}
+html[data-theme="escuro"] .nav-cta:hover {
+    background: #29483b;
+    color: #fff;
+}
+html[data-theme="escuro"] .hero {
+    background: radial-gradient(ellipse at 85% 5%, rgba(237, 118, 85, 0.12), transparent 32rem),
+        linear-gradient(135deg, #453921, #1b1d24 60%);
+}
+html[data-theme="escuro"] .eyebrow {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .eyebrow span {
+    background: #ed7655;
+}
+html[data-theme="escuro"] .hero h1 span {
+    color: #d65e40;
+}
+html[data-theme="escuro"] .hero-description {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .button {
+    border: 1px solid transparent;
+}
+html[data-theme="escuro"] .button-primary {
+    background: #ed7655;
+    color: #fff;
+}
+html[data-theme="escuro"] .button-primary:hover {
+    background: #d65e40;
+}
+html[data-theme="escuro"] .button-outline {
+    border-color: #383c48;
+    background: transparent;
+    color: #eceef2;
+}
+html[data-theme="escuro"] .button-outline:hover {
+    background: #2f333e;
+}
+html[data-theme="escuro"] .login-note {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .login-note a {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .hero-card {
+    border: 1px solid rgba(41, 72, 59, 0.08);
+    background: #252831;
+}
+html[data-theme="escuro"] .card-icon {
+    background: #452c21;
+    color: #d65e40;
+}
+html[data-theme="escuro"] .card-kicker {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .hero-card h2 {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .hero-card > p:last-of-type {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .card-tags span {
+    background: #1b1d24;
+    color: #eceef2;
+}
+html[data-theme="escuro"] .section-heading h2 {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .section-heading > p:last-child {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .feature-card {
+    border: 1px solid #383c48;
+    background: #252831;
+}
+html[data-theme="escuro"] .feature-number {
+    color: #d65e40;
+}
+html[data-theme="escuro"] .feature-card h3 {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .feature-card p {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .site-footer {
+    border-top: 1px solid #383c48;
+}
+html[data-theme="escuro"] .site-footer p {
+    color: #a9adb8;
+}
+/* Página inicial no escuro: fundo liso, sem degradê */
+html[data-theme="escuro"] .hero {
+    background: #1b1d24;
+}

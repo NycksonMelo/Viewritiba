@@ -477,4 +477,119 @@ body {
     line-height: 1.5;
 }
 
-
+/* ===== Tema escuro (alternado por js/tema.js) ===== */
+html[data-theme="escuro"] body {
+    background-color: #1b1d24;
+    color: #eceef2;
+}
+html[data-theme="escuro"] .page-header {
+    background-color: #15161c;
+    color: #FFFFFF;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+}
+html[data-theme="escuro"] .brand-link {
+    color: #FFFFFF;
+}
+html[data-theme="escuro"] .nav-link {
+    color: #D1D5DB;
+}
+html[data-theme="escuro"] .nav-link:hover {
+    color: #FFFFFF;
+}
+html[data-theme="escuro"] .avatar-circle {
+    background: linear-gradient(135deg, #FF7A59 0%, #FFA27B 100%);
+}
+html[data-theme="escuro"] .avatar-initial {
+    color: #FFFFFF;
+}
+html[data-theme="escuro"] .username {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .btn-action {
+    background-color: #2f333e;
+    color: #eceef2;
+    border: none;
+}
+html[data-theme="escuro"] .btn-action:hover {
+    background-color: #2f333e;
+}
+html[data-theme="escuro"] .btn-action-primary {
+    background-color: #FF7A59;
+    color: #FFFFFF;
+}
+html[data-theme="escuro"] .btn-action-primary:hover {
+    background-color: #E86A4C;
+}
+html[data-theme="escuro"] .stats-row {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .bio-row {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .contact-tag {
+    background-color: #252831;
+    border: 1px solid #383c48;
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .contact-tag svg {
+    color: #FF7A59;
+}
+html[data-theme="escuro"] .tabs-divider {
+    border-top: 1px solid #383c48;
+}
+html[data-theme="escuro"] .tab-button {
+    border: 1px solid #383c48;
+    background-color: #1b1d24;
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .tab-button:hover {
+    background-color: #452a21;
+    border-color: #383c48;
+    color: #d95739;
+}
+html[data-theme="escuro"] .tab-button.active {
+    background-color: #452921;
+    border-color: #ff7a59;
+    color: #d95739;
+}
+html[data-theme="escuro"] .tab-button:focus-visible {
+    outline: 2px solid #ff7a59;
+}
+html[data-theme="escuro"] .ig-event-card {
+    background-color: #252831;
+    border: 1px solid #383c48;
+    color: inherit;
+}
+html[data-theme="escuro"] .ig-event-cover {
+    background: linear-gradient(135deg, #15161c 0%, #15161c 100%);
+}
+html[data-theme="escuro"] .ig-event-cover::before {
+    background: radial-gradient(circle at top right, rgba(255, 122, 89, 0.4) 0%, transparent 70%);
+}
+html[data-theme="escuro"] .ig-event-date-tag {
+    background-color: rgba(37, 40, 49, 0.95);
+    color: #FF7A59;
+}
+html[data-theme="escuro"] .ig-event-title {
+    color: #FFFFFF;
+}
+html[data-theme="escuro"] .ig-event-local {
+    color: #E5E7EB;
+}
+html[data-theme="escuro"] .empty-events {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] #gridCompartilhados {
+    color: #f1f5f9;
+}
+html[data-theme="escuro"] #gridCompartilhados .ig-event-date-tag {
+    background-color: #452921;
+    color: #f05e4b;
+}
+html[data-theme="escuro"] #gridCompartilhados .compartilhado-remetente {
+    color: #e5e7eb;
+}
+html[data-theme="escuro"] #gridCompartilhados .compartilhado-mensagem {
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    color: #ffffff;
+}

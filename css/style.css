@@ -548,3 +548,89 @@ body {
     background-color:
         #FFFFFF;
 }
+
+/* ===== Tema escuro (alternado por js/tema.js) ===== */
+html[data-theme="escuro"] body {
+    background-color: #1b1d24;
+    color: #eceef2;
+}
+html[data-theme="escuro"] .page-header {
+    background-color: #15161c;
+    color: #FFFFFF;
+}
+html[data-theme="escuro"] .page-header h1 {
+    background: linear-gradient(
+            to right,
+            #ffffff,
+            #FF7A59
+        );
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+html[data-theme="escuro"] .page-main {
+    background-image: radial-gradient(
+            #15161c 0.5px,
+            transparent 0.5px
+        ),
+        radial-gradient(
+            #15161c 0.5px,
+            #1b1d24 0.5px
+        );
+    background-size: 20px 20px;
+    background-position: 0 0,
+        10px 10px;
+    background-color: #1b1d24;
+}
+html[data-theme="escuro"] .form-container {
+    background-color: #252831;
+}
+html[data-theme="escuro"] .form-header h2 {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .input-group input {
+    border: 1.5px solid #383c48;
+    background-color: #1b1d24;
+}
+html[data-theme="escuro"] .input-group input:focus {
+    outline: none;
+    background-color: #252831;
+    border-color: #FF7A59;
+}
+html[data-theme="escuro"] .btn-primary {
+    background-color: #FF7A59;
+    color: #eceef2;
+    border: none;
+}
+html[data-theme="escuro"] .btn-primary:hover {
+    background-color: #E86A4C;
+}
+html[data-theme="escuro"] .cancel-link {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .cancel-link:hover {
+    color: #eceef2;
+}
+html[data-theme="escuro"] #buscar {
+    background-color: #15161c;
+    color: #FFFFFF;
+    border: none;
+}
+html[data-theme="escuro"] #buscar:hover {
+    background-color: #FF7A59;
+}
+html[data-theme="escuro"] #pesquisa {
+    border: 1.5px solid #383c48;
+    background-color: #252831;
+}
+html[data-theme="escuro"] #pesquisa:focus {
+    outline: none;
+    border-color: #FF7A59;
+    background-color: #252831;
+}
+/* Logo sem sublinhado em todas as páginas */
+.page-header a.brand-link,
+.page-header a.brand-link:hover,
+.page-header a.brand-link:focus {
+    text-decoration: none;
+}

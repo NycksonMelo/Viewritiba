@@ -14,8 +14,9 @@ if (!is_array($aviso)) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Conta suspensa | Viewritiba</title>
-    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/style.css?v=42">
     <link rel="stylesheet" href="admin.css">
+    <script src="../css/tema.js"></script>
 </head>
 <body>
     <header class="page-header">

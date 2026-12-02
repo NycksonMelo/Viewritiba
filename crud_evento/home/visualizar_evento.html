@@ -7,7 +7,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="../../css/style.css?v=42">
     <!-- mesmo visual do modal "Detalhes" da tela Eventos do participante -->
     <link rel="stylesheet" href="../../crud_participante/css/eventos.css?v=13">
     <link rel="stylesheet" href="../../compartilhamento_eventos/compartilhar-modal.css">
@@ -49,8 +49,19 @@
         .event-details-favoritar[hidden] {
             display: none;
         }
-    </style>
-    <link rel="stylesheet" href="../../css/cabecalho.css?v=5">
+
+/* ===== Tema escuro (alternado por js/tema.js) ===== */
+html[data-theme="escuro"] .event-details-favoritar {
+    border: 0;
+    color: #fff;
+    background: #c64d32;
+}
+html[data-theme="escuro"] .event-details-favoritar:hover {
+    background: #a83e28;
+}
+</style>
+    <link rel="stylesheet" href="../../css/cabecalho.css?v=42">
+    <script src="../../css/tema.js"></script>
 </head>
 <body>
     <header class="page-header">

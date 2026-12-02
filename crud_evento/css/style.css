@@ -1507,3 +1507,361 @@ body {
 body {
     background: #F7F5F2;
 }
+
+/* ===== Tema escuro (alternado por js/tema.js) ===== */
+html[data-theme="escuro"] body {
+    background: radial-gradient(
+            ellipse at 90% 20%,
+            rgba(255, 130, 104, 0.42),
+            transparent 48%
+        ),
+        radial-gradient(
+            ellipse at 5% 85%,
+            rgba(69, 42, 33, 0.55),
+            transparent 50%
+        ),
+        linear-gradient(
+            125deg,
+            #1b1d24 0%,
+            #452c21 45%,
+            #452921 100%
+        );
+    color: #eceef2;
+}
+html[data-theme="escuro"] a {
+    color: inherit;
+}
+html[data-theme="escuro"] .page-header {
+    background: #15161c;
+    color: #ffffff;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.10);
+}
+html[data-theme="escuro"] .page-header h1 {
+    color: #ffffff;
+}
+html[data-theme="escuro"] .page-header h1::first-letter {
+    color: #ff7057;
+}
+html[data-theme="escuro"] .btn-outline {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.30);
+}
+html[data-theme="escuro"] .btn-outline:hover {
+    background: #ff7057;
+    border-color: #ff7057;
+}
+html[data-theme="escuro"] .search-section {
+    background: linear-gradient(
+            120deg,
+            rgba(37, 40, 49, 0.98),
+            rgba(27, 29, 36, 0.95) 60%,
+            rgba(69, 43, 33, 0.86)
+        );
+    border: 1px solid rgba(56, 60, 72, 0.9);
+}
+html[data-theme="escuro"] .search-section::after {
+    background: radial-gradient(
+            circle,
+            rgba(255, 112, 87, 0.20),
+            rgba(255, 112, 87, 0.04) 65%,
+            transparent 75%
+        );
+}
+html[data-theme="escuro"] .search-header::before {
+    background: #452a21;
+    color: #e95c45;
+    border: 1px solid #383c48;
+}
+html[data-theme="escuro"] .search-header h2 {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .search-header p {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] #pesquisa, html[data-theme="escuro"] #filtro_categoria, html[data-theme="escuro"] #filtro_data {
+    color: #eceef2;
+    background: rgba(37, 40, 49, 0.96);
+    border: 1px solid #383c48;
+    outline: none;
+}
+html[data-theme="escuro"] #pesquisa::placeholder {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] #pesquisa:hover, html[data-theme="escuro"] #filtro_categoria:hover, html[data-theme="escuro"] #filtro_data:hover {
+    border-color: #383c48;
+}
+html[data-theme="escuro"] #pesquisa:focus, html[data-theme="escuro"] #filtro_categoria:focus, html[data-theme="escuro"] #filtro_data:focus {
+    background: #252831;
+    border-color: #ff7057;
+}
+html[data-theme="escuro"] #buscar, html[data-theme="escuro"] #novo {
+    color: white;
+    background: linear-gradient(
+            135deg,
+            #ff856e,
+            #ff6048
+        );
+    border: none;
+}
+html[data-theme="escuro"] #buscar:hover, html[data-theme="escuro"] #novo:hover {
+    background: #e85a43;
+}
+html[data-theme="escuro"] #filtro_apagar {
+    color: white;
+    background: linear-gradient(
+            135deg,
+            #ff856e,
+            #ff6048
+        );
+    border: none;
+}
+html[data-theme="escuro"] #filtro_apagar:hover {
+    background: #e85a43;
+}
+html[data-theme="escuro"] .section-header h2 {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .section-header h2::after {
+    background: #ff7057;
+}
+html[data-theme="escuro"] #lista th {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] #lista td {
+    background: rgba(37, 40, 49, 0.94);
+    color: #eceef2;
+    border-top: 1px solid rgba(56, 60, 72, 0.9);
+    border-bottom: 1px solid rgba(56, 60, 72, 0.9);
+}
+html[data-theme="escuro"] #lista td:first-child {
+    color: #eceef2;
+    border-left: 1px solid rgba(56, 60, 72, 0.9);
+}
+html[data-theme="escuro"] #lista td:first-child::before {
+    background: #ff7057;
+}
+html[data-theme="escuro"] #lista td:last-child {
+    border-right: 1px solid rgba(56, 60, 72, 0.9);
+}
+html[data-theme="escuro"] #lista tbody tr:hover td {
+    background: #1b1d24;
+}
+html[data-theme="escuro"] #lista a {
+    background: #1b1d24;
+    color: #eceef2;
+}
+html[data-theme="escuro"] #lista a[href*="comentarios"] {
+    background: #1b1d24;
+    color: #eceef2;
+}
+html[data-theme="escuro"] #lista a[href*="comentarios"]:hover {
+    background: #2f333e;
+}
+html[data-theme="escuro"] #lista a[href*="evento_alterar"] {
+    background: #212d45;
+    color: #2563eb;
+}
+html[data-theme="escuro"] #lista a[href*="evento_alterar"]:hover {
+    background: #212d45;
+}
+html[data-theme="escuro"] #lista a[onclick*="excluir"] {
+    background: #452121;
+    color: #c62828;
+}
+html[data-theme="escuro"] #lista a[onclick*="excluir"]:hover {
+    background: #452121;
+}
+html[data-theme="escuro"] #lista a[onclick*="favoritar"] {
+    background: #452b21;
+    color: #e85a43;
+}
+html[data-theme="escuro"] #lista a[onclick*="favoritar"]:hover {
+    background: #452a21;
+}
+html[data-theme="escuro"] #lista p {
+    background: rgba(37, 40, 49, 0.94);
+    border: 1px dashed #383c48;
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .form-container {
+    background: rgba(37, 40, 49, 0.98);
+    border: 1px solid rgba(56, 60, 72, 0.9);
+}
+html[data-theme="escuro"] .form-header h2 {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .form-header p {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .input-group label {
+    color: #eceef2;
+}
+html[data-theme="escuro"] .input-group input, html[data-theme="escuro"] .input-group select, html[data-theme="escuro"] .input-group textarea {
+    background: #1b1d24;
+    color: #eceef2;
+    border: 1px solid #383c48;
+    outline: none;
+}
+html[data-theme="escuro"] .input-group input:hover, html[data-theme="escuro"] .input-group select:hover, html[data-theme="escuro"] .input-group textarea:hover {
+    border-color: #383c48;
+}
+html[data-theme="escuro"] .input-group input:focus, html[data-theme="escuro"] .input-group select:focus, html[data-theme="escuro"] .input-group textarea:focus {
+    background: #252831;
+    border-color: #ff7057;
+}
+html[data-theme="escuro"] .modern-form > button, html[data-theme="escuro"] .modern-form > input[type="submit"], html[data-theme="escuro"] .modern-form > input[type="button"], html[data-theme="escuro"] .form-container form > button, html[data-theme="escuro"] .form-container form > input[type="submit"], html[data-theme="escuro"] .form-container form > input[type="button"] {
+    background: linear-gradient(
+        135deg,
+        #ff8a72 0%,
+        #ff7057 50%,
+        #ed543c 100%
+    );
+    color: white;
+    border: none;
+}
+html[data-theme="escuro"] .categorias-input {
+    background: #1b1d24;
+    border: 1px solid #383c48;
+}
+html[data-theme="escuro"] .categorias-input:hover {
+    border-color: #383c48;
+}
+html[data-theme="escuro"] .categorias-input.aberto, html[data-theme="escuro"] .categorias-input:focus-within {
+    background: #252831;
+    border-color: #ff7057;
+}
+html[data-theme="escuro"] .categoria-tag {
+    background: #452b21;
+    color: #e85a43;
+    border: none;
+}
+html[data-theme="escuro"] .categorias-autocomplete .categoria-tag button {
+    background: transparent;
+    color: #ff7057;
+    border: none;
+}
+html[data-theme="escuro"] .categorias-autocomplete .categoria-tag button:hover {
+    background: transparent;
+    color: #e85a43;
+}
+html[data-theme="escuro"] .categorias-autocomplete .categorias-input input {
+    background: transparent;
+    border: none;
+    outline: none;
+}
+html[data-theme="escuro"] .categorias-input input::placeholder {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .categorias-autocomplete .categorias-acoes button {
+    background: transparent;
+    color: #a9adb8;
+    border: none;
+}
+html[data-theme="escuro"] .categorias-autocomplete .categorias-acoes button:hover {
+    background: rgba(255, 112, 87, 0.1);
+    color: #eceef2;
+}
+html[data-theme="escuro"] .search-area .categorias-input {
+    background: rgba(37, 40, 49, 0.96);
+    border-color: #383c48;
+}
+html[data-theme="escuro"] .search-area .categorias-input:hover {
+    border-color: #383c48;
+}
+html[data-theme="escuro"] .search-area .categorias-input.aberto, html[data-theme="escuro"] .search-area .categorias-input:focus-within {
+    background: #252831;
+    border-color: #ff7057;
+}
+html[data-theme="escuro"] .categorias-sugestoes {
+    background: #252831;
+    border: none;
+}
+html[data-theme="escuro"] .categorias-sugestoes li[data-id]:hover, html[data-theme="escuro"] .categorias-sugestoes li.destaque {
+    background: rgba(255, 112, 87, 0.08);
+}
+html[data-theme="escuro"] .categorias-sugestoes li.marcada {
+    background: rgba(255, 112, 87, 0.16);
+    color: #e85a43;
+}
+html[data-theme="escuro"] .categorias-sugestoes li.marcada:hover, html[data-theme="escuro"] .categorias-sugestoes li.marcada.destaque {
+    background: rgba(255, 112, 87, 0.24);
+}
+html[data-theme="escuro"] .categorias-sugestoes li.sem-resultado {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] :focus-visible {
+    outline: 3px solid rgba(255, 112, 87, 0.5);
+}
+html[data-theme="escuro"] #enviar {
+    background: linear-gradient(
+        135deg,
+        #ff8a72 0%,
+        #ff7057 50%,
+        #ed543c 100%
+    );
+    color: #ffffff;
+    border: none;
+}
+html[data-theme="escuro"] #enviar:focus-visible {
+    outline: 3px solid #383c48;
+}
+html[data-theme="escuro"] .search-section::after {
+    background-image: url("../img/jardimbotanico.jpg");
+    background-repeat: no-repeat;
+    background-position: center right;
+    background-size: contain;
+}
+html[data-theme="escuro"] body {
+    background: radial-gradient(
+            ellipse at 95% 18%,
+            rgba(255, 135, 110, 0.36),
+            transparent 52%
+        ),
+        linear-gradient(
+            120deg,
+            #1b1d24 0%,
+            #452c21 48%,
+            #452921 100%
+        );
+}
+html[data-theme="escuro"] #lista td {
+    border-top-color: #383c48;
+    border-bottom-color: #383c48;
+}
+html[data-theme="escuro"] #lista td:first-child {
+    border-left-color: #383c48;
+}
+html[data-theme="escuro"] #lista td:last-child {
+    border-right-color: #383c48;
+}
+html[data-theme="escuro"] #lista tbody tr:hover td {
+    background: #1b1d24;
+    border-top-color: #383c48;
+    border-bottom-color: #383c48;
+}
+html[data-theme="escuro"] #lista tbody tr:hover td:first-child {
+    border-left-color: #383c48;
+}
+html[data-theme="escuro"] #lista tbody tr:hover td:last-child {
+    border-right-color: #383c48;
+}
+html[data-theme="escuro"] #pesquisa, html[data-theme="escuro"] #filtro_categoria, html[data-theme="escuro"] #filtro_data {
+    border-color: #383c48;
+}
+html[data-theme="escuro"] .btn-compartilhar {
+    background-color: #452921;
+    color: #f4513b;
+    border: none;
+}
+html[data-theme="escuro"] .btn-compartilhar:hover {
+    background-color: #452921;
+}
+html[data-theme="escuro"] body {
+    background: #1b1d24;
+}
+/* A ilustração tem fundo branco: inverte e mescla para sumir no escuro */
+html[data-theme="escuro"] .search-section::after {
+    filter: invert(1) hue-rotate(180deg);
+    mix-blend-mode: screen;
+}

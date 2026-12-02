@@ -203,3 +203,54 @@
     flex-shrink: 0;
     gap: 0.5rem;
 }
+
+/* ===== Tema escuro (alternado por js/tema.js) ===== */
+html[data-theme="escuro"] .admin-message {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .moderator-header {
+    color: #fff;
+}
+html[data-theme="escuro"] .moderation-section {
+    background: #252831;
+}
+html[data-theme="escuro"] .moderation-heading p, html[data-theme="escuro"] .moderation-card p {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .ban-reason {
+    border-left: 4px solid #FF7A59;
+    background: #1b1d24;
+}
+html[data-theme="escuro"] .ban-reason small {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .moderation-card .btn-warning {
+    border: 0;
+    background: #b54708;
+    color: #fff;
+}
+html[data-theme="escuro"] .moderation-card .btn-warning:hover {
+    background: #93370d;
+}
+html[data-theme="escuro"] .moderation-card {
+    border: 1px solid #383c48;
+}
+html[data-theme="escuro"] .ban-reason-form textarea {
+    border: 1px solid #383c48;
+}
+html[data-theme="escuro"] .moderation-card .btn-danger {
+    border: 0;
+    background: #b42318;
+    color: #fff;
+}
+html[data-theme="escuro"] .moderation-card .btn-danger:hover {
+    background: #912018;
+}
+html[data-theme="escuro"] .btn-secondary {
+    border: 1px solid #383c48;
+    background: #252831;
+    color: #eceef2;
+}
+html[data-theme="escuro"] #form-categoria input, html[data-theme="escuro"] .ban-reason-form input[type="text"] {
+    border: 1px solid #383c48;
+}

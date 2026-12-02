@@ -57,3 +57,20 @@
     align-self: flex-start;
     margin-top: auto;
 }
+
+/* ===== Tema escuro (alternado por js/tema.js) ===== */
+html[data-theme="escuro"] .catalog-heading > p {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .catalog-search input {
+    border: 1px solid #383c48;
+}
+html[data-theme="escuro"] .public-event-card {
+    background: #252831;
+}
+html[data-theme="escuro"] .public-event-card p {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .public-event-card .event-description {
+    color: #eceef2;
+}

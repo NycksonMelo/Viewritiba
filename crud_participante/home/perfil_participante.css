@@ -203,3 +203,56 @@
         width: 100%;
     }
 }
+
+/* ===== Tema escuro (alternado por js/tema.js) ===== */
+html[data-theme="escuro"] .page-header .brand-link {
+    color: #fff;
+}
+html[data-theme="escuro"] .page-header .brand-link h1 {
+    background: linear-gradient(to right, #ffffff, #ff7a59);
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+html[data-theme="escuro"] .page-header .nav-link {
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    background: rgba(255, 255, 255, 0.08);
+    color: #e4e9e5;
+}
+html[data-theme="escuro"] .page-header .nav-link:hover {
+    border-color: rgba(255, 255, 255, 0.2);
+    background: rgba(255, 255, 255, 0.16);
+    color: #fff;
+}
+html[data-theme="escuro"] .page-header .brand-link:focus-visible, html[data-theme="escuro"] .page-header .nav-link:focus-visible {
+    outline: 3px solid #ff9a7c;
+}
+html[data-theme="escuro"] .participant-profile-card {
+    background: #252831;
+}
+html[data-theme="escuro"] .participant-avatar {
+    background: #FF7A59;
+    color: #eceef2;
+}
+html[data-theme="escuro"] .profile-eyebrow {
+    color: #C64D32;
+}
+html[data-theme="escuro"] .profile-email {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .profile-details div {
+    background: #1b1d24;
+}
+html[data-theme="escuro"] .profile-details dt {
+    color: #a9adb8;
+}
+html[data-theme="escuro"] .profile-shortcut {
+    border: 1px solid #383c48;
+    background-color: #1b1d24;
+    color: #eceef2;
+}
+html[data-theme="escuro"] .profile-shortcut:hover {
+    border-color: #ff795e;
+    background-color: #452a21;
+    color: #e45d42;
+}
