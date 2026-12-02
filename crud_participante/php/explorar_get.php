@@ -37,7 +37,7 @@ $total_favoritadas = array_sum($favoritas);
 
 $stmt = $conexao->prepare(
     "SELECT evento.*, organizador.nome AS organizador,
-            (SELECT GROUP_CONCAT(id_categoria) FROM evento_categoria
+            (SELECT string_agg(id_categoria::text, ',') FROM evento_categoria
               WHERE id_evento = evento.id) AS categorias,
             (SELECT AVG(nota) FROM avaliacao_comentario
               WHERE id_evento = evento.id) AS nota_media,

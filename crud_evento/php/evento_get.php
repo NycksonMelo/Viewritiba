@@ -50,10 +50,10 @@ if (isset($_GET['id'])) {
         "$consulta
          WHERE evento.id_organizador = ?
            AND (
-               evento.titulo LIKE ?
-               OR evento.descricao LIKE ?
-               OR evento.local LIKE ?
-               OR organizador.nome LIKE ?
+               evento.titulo ILIKE ?
+               OR evento.descricao ILIKE ?
+               OR evento.local ILIKE ?
+               OR organizador.nome ILIKE ?
            )
            AND evento.id IN (
                SELECT id_evento
@@ -76,10 +76,10 @@ if (isset($_GET['id'])) {
         "$consulta
          WHERE evento.id_organizador = ?
            AND (
-               evento.titulo LIKE ?
-               OR evento.descricao LIKE ?
-               OR evento.local LIKE ?
-               OR organizador.nome LIKE ?
+               evento.titulo ILIKE ?
+               OR evento.descricao ILIKE ?
+               OR evento.local ILIKE ?
+               OR organizador.nome ILIKE ?
            )"
     );
     $stmt->bind_param(

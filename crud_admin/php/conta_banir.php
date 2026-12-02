@@ -47,7 +47,7 @@ if (!$conta) {
 $stmt = $conexao->prepare(
     'INSERT INTO conta_banimento (tipo_conta, id_conta, motivo)
      VALUES (?, ?, ?)
-     ON DUPLICATE KEY UPDATE motivo = VALUES(motivo), banido_em = CURRENT_TIMESTAMP'
+     ON CONFLICT (tipo_conta, id_conta) DO UPDATE SET motivo = EXCLUDED.motivo, banido_em = CURRENT_TIMESTAMP'
 );
 $stmt->bind_param('sis', $tipo, $id, $motivo);
 $stmt->execute();

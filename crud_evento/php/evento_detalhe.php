@@ -23,7 +23,7 @@ $retorno = [
 
 $stmt = $conexao->prepare(
     "SELECT evento.*, organizador.nome AS organizador,
-            (SELECT GROUP_CONCAT(nome_categoria ORDER BY nome_categoria SEPARATOR ', ')
+            (SELECT string_agg(nome_categoria::text, ', ' ORDER BY nome_categoria::text)
                FROM evento_categoria
               INNER JOIN categoria ON categoria.id_categoria = evento_categoria.id_categoria
               WHERE id_evento = evento.id) AS categorias,

@@ -5,3 +5,7 @@ documentos/
 # Arquivos de sistema
 .DS_Store
 Thumbs.db
+
+
+# Senha do banco
+config/banco.local.php

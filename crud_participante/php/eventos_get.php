@@ -23,11 +23,8 @@ exigir_conta_nao_banida($conexao, 'participante', $id_participante);
 $sql = "SELECT evento.*,
                organizador.nome AS organizador,
                (
-                   SELECT GROUP_CONCAT(
-                       DISTINCT categoria.nome_categoria
-                       ORDER BY categoria.nome_categoria
-                       SEPARATOR ', '
-                   )
+                   SELECT string_agg(DISTINCT categoria.nome_categoria::text, ', '
+                       ORDER BY categoria.nome_categoria::text)
                    FROM evento_categoria
                    INNER JOIN categoria
                        ON categoria.id_categoria = evento_categoria.id_categoria
@@ -52,10 +49,10 @@ $tipos = "i";
 if (isset($_GET['titulo']) && trim($_GET['titulo']) !== '') {
     $busca = "%" . trim($_GET['titulo']) . "%";
 
-    $filtros[] = '(evento.titulo LIKE ?
-                   OR evento.descricao LIKE ?
-                   OR evento.`local` LIKE ?
-                   OR organizador.nome LIKE ?)';
+    $filtros[] = '(evento.titulo ILIKE ?
+                   OR evento.descricao ILIKE ?
+                   OR evento.local ILIKE ?
+                   OR organizador.nome ILIKE ?)';
 
     $parametros[] = $busca;
     $parametros[] = $busca;

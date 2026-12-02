@@ -4,7 +4,7 @@ exigir_moderador();
 require_once __DIR__ . '/conexao.php';
 
 $eventos_resultado = $conexao->query(
-    "SELECT e.id, e.titulo, e.data_hora, e.`local`,
+    "SELECT e.id, e.titulo, e.data_hora, e.local,
             COALESCE(o.nome, 'Organizador indisponível') AS organizador
      FROM evento e
      LEFT JOIN organizador o ON o.id = e.id_organizador
