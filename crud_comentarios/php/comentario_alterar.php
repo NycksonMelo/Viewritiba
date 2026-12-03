@@ -2,6 +2,7 @@
 session_start();
 include_once('conexao.php');
 include_once('../../php/usuario_logado.php');
+require_once __DIR__ . '/../../crud_admin/php/banimentos.php';
 header("Content-type:application/json;charset:utf-8");
 
 $usuario = usuario_logado();
@@ -23,9 +24,11 @@ if($usuario['tipo'] !== 'participante'){
     exit;
 }
 
+exigir_conta_nao_banida($conexao, $usuario['tipo'], $usuario['id']);
+
 $id_comentario = (int)($_POST['id_comentario'] ?? $_GET['id_comentario'] ?? '');
 $texto = trim(($_POST['texto'] ?? ''));
-$nota = (int)($_POST['nota'] ??'');
+$nota = filter_input(INPUT_POST, 'nota', FILTER_VALIDATE_INT, ['options' => ['min_range' => 1, 'max_range' => 5]]);
 
 if(!$id_comentario || !$texto || !$nota){
     echo json_encode([
@@ -59,7 +62,10 @@ if($stmt_existe->get_result()->num_rows == 0){
 }
 $stmt_existe->close();
 
-$stmt = $conexao->prepare("UPDATE avaliacao_comentario SET texto = ?, nota = ? WHERE id_comentario = ?");
+$stmt = $conexao->prepare("UPDATE avaliacao_comentario
+    SET editado_em = CASE WHEN texto <> ? OR nota <> ? THEN NOW() ELSE editado_em END,
+        texto = ?, nota = ?
+    WHERE id_comentario = ?");
 if(!$stmt){
     echo json_encode([
         'status' => 'nok',
@@ -69,7 +75,7 @@ if(!$stmt){
     exit;
 }
 
-$stmt->bind_param("sii", $texto, $nota, $id_comentario);
+$stmt->bind_param("sisii", $texto, $nota, $texto, $nota, $id_comentario);
 $stmt->execute();
 
 $retorno = [

@@ -176,6 +176,7 @@ function preencherTabela(tabela) {
                         ${icone("info")}
                     </a>
 
+                    ${new Date(tabela[i].data_hora.replace(" ", "T")) <= new Date() ? "" : `
                     <a class="btn-icone" title="Alterar" aria-label="Alterar"
                         href="evento_alterar.html?id=${tabela[i].id}">
                         ${icone("editar")}
@@ -185,6 +186,7 @@ function preencherTabela(tabela) {
                         onclick="excluir(${tabela[i].id}); return false;">
                         ${icone("excluir")}
                     </a>
+                    `}
                 </td>
             </tr>
         `;

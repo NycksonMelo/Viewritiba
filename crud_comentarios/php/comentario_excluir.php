@@ -2,6 +2,7 @@
 session_start();
 include_once('conexao.php');
 include_once('../../php/usuario_logado.php');
+require_once __DIR__ . '/../../crud_admin/php/banimentos.php';
 header("Content-type:application/json;charset:utf-8");
 
 $usuario = usuario_logado();
@@ -13,6 +14,12 @@ if($usuario === null){
     ]);
     exit;
 }
+
+if($usuario['tipo'] !== 'participante'){
+    echo json_encode(['status' => 'nok', 'mensagem_retorno' => 'Organizadores só podem visualizar os comentários.', 'data' => []]);
+    exit;
+}
+exigir_conta_nao_banida($conexao, $usuario['tipo'], $usuario['id']);
 
 $id_comentario = filter_input(INPUT_GET, 'id_comentario', FILTER_VALIDATE_INT);
 if(!$id_comentario){

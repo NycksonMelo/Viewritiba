@@ -1,6 +1,5 @@
 let comentarios = [];
 let elementos_tela;
-let add_comentario = true;
 let tipo_conta = "";
 const parametros = new URLSearchParams(window.location.search);
 const id_evento = parametros.get("id");
@@ -38,19 +37,9 @@ async function vizualizacao_comentario() {
         const resposta = await fetch("../php/valida_sessao.php");
         const retorno = await resposta.json();
         tipo_conta = (retorno.data && retorno.data.tipo) || "";
-        add_comentario = tipo_conta !== "organizador";
     } catch (erro) {
-        add_comentario = true;
     }
     ajustar_links_participante();
-    const composer = document.getElementById("composer");
-    if (composer) {
-        if (add_comentario) {
-            composer.hidden = false;
-        } else {
-            composer.remove();
-        }
-    }
 }
 async function enviar() {
     const comentario = document.getElementById("new_comentario");
@@ -89,14 +78,28 @@ async function carregar_comentarios() {
         const resposta = await fetch(`../../crud_comentarios/php/comentario_get.php?id_evento=${id_evento}`);
         const retorno = await resposta.json();
         comentarios = retorno.status == "ok" ? (retorno.data || []) : [];
+        mostrar_formulario(retorno.pode_comentar, retorno.motivo);
         renderizar_comentarios();
     } catch (erro) {
         elementos_tela.innerHTML = "<p>Não foi possível carregar os comentários.</p>";
     }
 }
 
+// Cinco estrelas, preenchidas conforme a nota
+function estrelas(nota) {
+    const n = Number(nota) || 0;
+    if (!n) return "";
+    return `<div class="comentario-estrelas" aria-label="Nota ${n} de 5">
+        <span aria-hidden="true">${"★".repeat(n)}${"☆".repeat(5 - n)}</span> <small>${n}/5</small>
+    </div>`;
+}
+
 function renderizar_comentarios() {
     elementos_tela.innerHTML = "";
+    if (comentarios.length === 0) {
+        elementos_tela.innerHTML = "<p>Ainda não há nenhum comentário.</p>";
+        return;
+    }
     comentarios.forEach(comentario => {
         elementos_tela.innerHTML += `
             <div class="comentario-card">
@@ -104,11 +107,12 @@ function renderizar_comentarios() {
                     <span class="comentario-user">${comentario.usuario}</span>
                     <span class="comentario-data">${comentario.data_criacao}</span>
                 </div>
+                ${comentario.editado_em ? '<em class="comentario-editado">-EDITADO-</em>' : ""}
                 <p class="comentario-texto">${comentario.texto}</p>
-                <span >★Nota: ${comentario.nota}/5</span>
-                ${add_comentario ? `<div class="comentario-acoes">
-                    <button type="button" class="btn-alterar" onclick="alterar_comentario(${comentario.id})">Alterar</button>
-                    <button type="button" class="btn-delete" onclick="excluir_comentario(${comentario.id})">Excluir</button>
+                ${estrelas(comentario.nota)}
+                ${comentario.meu ? `<div class="comentario-acoes">
+                    <button type="button" class="btn-icone" title="Alterar" aria-label="Alterar" onclick="alterar_comentario(${comentario.id})">${icone("editar")}</button>
+                    <button type="button" class="btn-icone" title="Excluir" aria-label="Excluir" onclick="excluir_comentario(${comentario.id})">${icone("excluir")}</button>
                 </div>` : ""}
             </div>
         `;
@@ -136,6 +140,15 @@ async function excluir_comentario(id_comentario) {
         alert("Não foi possível excluir o comentário.");
     }
 }
+// O formulário só aparece para quem ainda pode comentar
+function mostrar_formulario(pode_comentar, motivo) {
+    const composer = document.getElementById("composer");
+    if (!composer) return;
+    composer.hidden = !pode_comentar;
+    const aviso = document.getElementById("aviso_comentario");
+    aviso.textContent = pode_comentar ? "" : (motivo || "");
+}
+
 // Mostra o menu de quem está logado (participante ou organizador) e aponta o logo para o painel dele
 function ajustar_links_participante() {
     const menu = document.getElementById("menu_" + tipo_conta);

@@ -137,3 +137,11 @@ html[data-theme="escuro"] #lista tr.favoritado td:last-child {
 html[data-theme="escuro"] #lista tbody tr.favoritado:hover td {
     background: #452b21;
 }
+/* Botão Alterar no escuro: mesmo tom e transparência dos outros botões de ação */
+html[data-theme="escuro"] #lista a[href*="evento_alterar"] {
+    background: rgba(233, 95, 71, 0.10);
+    color: #e95f47;
+}
+html[data-theme="escuro"] #lista a[href*="evento_alterar"]:hover {
+    background: rgba(233, 95, 71, 0.18);
+}

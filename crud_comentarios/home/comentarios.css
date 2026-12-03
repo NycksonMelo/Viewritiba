@@ -385,3 +385,62 @@ html[data-theme="escuro"] .btn-primary:hover {
     background-color: #E86A4C;
     color: #eceef2;
 }
+#composer[hidden] {
+    display: none;
+}
+/* Aviso de por que não dá para comentar, no laranja do site */
+#aviso_comentario,
+html[data-theme="escuro"] #aviso_comentario {
+    color: #ff7a59;
+    font-weight: 600;
+    white-space: pre-line;
+}
+
+/* Cartão do comentário: nome e data, texto, estrelas e ações */
+.comentario-card,
+.comentario-card:hover {
+    border-bottom-width: 1px;
+    border-bottom-color: var(--borda);
+}
+html[data-theme="escuro"] .comentario-card,
+html[data-theme="escuro"] .comentario-card:hover {
+    border-bottom-color: #383c48;
+}
+.comentario-texto {
+    margin: 0.75rem 0;
+}
+.comentario-estrelas {
+    color: #ff8f72;
+    letter-spacing: 1px;
+}
+.comentario-estrelas small {
+    color: #8a8f99;
+    letter-spacing: normal;
+}
+.comentario-card .comentario-acoes {
+    margin-top: 0.75rem;
+}
+/* Mesmos botões de ação das listas de eventos */
+.comentario-acoes button.btn-icone,
+html[data-theme="escuro"] .comentario-acoes button.btn-icone {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 0;
+    border-radius: 9px;
+    background: rgba(233, 95, 71, 0.10);
+    color: #e95f47;
+}
+.comentario-acoes button.btn-icone:hover,
+html[data-theme="escuro"] .comentario-acoes button.btn-icone:hover {
+    background: rgba(233, 95, 71, 0.18);
+}
+/* "editado" logo abaixo do nome */
+.comentario-editado {
+    display: block;
+    color: #8a8f99;
+    font-size: 0.8rem;
+}

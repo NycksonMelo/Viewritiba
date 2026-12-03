@@ -29,6 +29,9 @@ $id_organizador = (int) $_SESSION['organizador_id'];
 require_once __DIR__ . '/../../crud_admin/php/banimentos.php';
 exigir_conta_nao_banida($conexao, 'organizador', $id_organizador);
 
+require_once __DIR__ . '/regra_evento.php';
+bloquear_evento_realizado($conexao, $id, $id_organizador);
+
 // confere se o evento é do organizador antes de apagar o que está ligado a ele
 $stmt = $conexao->prepare("SELECT id FROM evento WHERE id = ? AND id_organizador = ?");
 $stmt->bind_param("ii", $id, $id_organizador);

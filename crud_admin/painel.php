@@ -13,8 +13,8 @@ if (($_SESSION['papel'] ?? '') !== 'moderador') {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Painel de moderação | Viewritiba</title>
     <link rel="stylesheet" href="../css/style.css?v=42">
-    <link rel="stylesheet" href="admin.css">
-    <script src="../css/tema.js"></script>
+    <link rel="stylesheet" href="admin.css?v=17">
+    <script src="../css/tema.js?v=10"></script>
 </head>
 <body>
     <header class="page-header">

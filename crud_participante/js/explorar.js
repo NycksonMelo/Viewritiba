@@ -22,7 +22,7 @@ async function carregarEventos() {
     linkTodos.hidden = true;
 
     try {
-        const retorno = await fetch("../php/explorar_get.php");
+        const retorno = await fetch("../../crud_comentarios/php/recomendacao_get.php");
         const resposta = await retorno.json();
 
         if (resposta.status == "ok" && resposta.data.length > 0) {

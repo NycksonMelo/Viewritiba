@@ -260,14 +260,10 @@ html[data-theme="escuro"] #lista-explorar tr.favoritado:hover td {
 html[data-theme="escuro"] .explorar-link-todos {
     color: #c64d32;
 }
-/* Favoritados no escuro: laranja sólido e mais claro */
+/* Favoritados no escuro: linha em laranja transparente */
 html[data-theme="escuro"] #lista-explorar tr.favoritado td,
 html[data-theme="escuro"] #lista-explorar tr.favoritado:hover td {
-    background: #b8604a;
-    border-color: #ff9a7c;
+    background: rgba(184, 96, 74, 0.35);
+    border-color: rgba(255, 154, 124, 0.45);
     color: #ffffff;
-}
-html[data-theme="escuro"] #lista-explorar tr.favoritado td a {
-    background: #ffe3da;
-    color: #b23c22;
 }

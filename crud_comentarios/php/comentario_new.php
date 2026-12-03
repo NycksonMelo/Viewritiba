@@ -1,6 +1,7 @@
 <?php
 session_start();
 include_once('conexao.php');
+require_once __DIR__ . '/regras_comentario.php';
 include_once('../../php/usuario_logado.php');
 include_once('../../crud_admin/php/banimentos.php');
 header("Content-type:application/json;charset:utf-8");
@@ -16,7 +17,7 @@ function responder($status, $mensagem, $data = []) {
 
 $texto = trim($_POST['texto'] ?? '');
 $id_evento = filter_input(INPUT_POST, 'id_evento', FILTER_VALIDATE_INT);
-$nota = (int)($_POST['nota'] ?? '');
+$nota = filter_input(INPUT_POST, 'nota', FILTER_VALIDATE_INT, ['options' => ['min_range' => 1, 'max_range' => 5]]);
 $usuario = usuario_logado();
 if($usuario == null){
     responder('nok', 'Faça login para comentar.');
@@ -28,29 +29,26 @@ exigir_conta_nao_banida($conexao, $usuario['tipo'], $usuario['id']);
 $tipo_conta = $usuario['tipo'];
 $id_usuario = $usuario['id'];
 
-if(!$texto || $texto == '' || !$nota ){
+if($texto === ''){
     responder('nok', 'É necessário preencher todos os campos.');
+}
+if(!$nota){
+    responder('nok', 'Escolha uma nota de 1 a 5.');
 }
 if(!$id_evento){
     responder('nok', 'Evento não encontrado.');
 }
 
-$stmt_evento = $conexao->prepare("SELECT id, data_hora > NOW() AS futuro FROM evento WHERE id = ?");
-if(!$stmt_evento){
-    responder('nok', 'Erro ao consultar evento: ' . $conexao->error);
-}
-$stmt_evento->bind_param("i", $id_evento);
-$stmt_evento->execute();
-$resultado_evento = $stmt_evento->get_result();
+// Trava por participante e evento: dois envios ao mesmo tempo não geram dois comentários
+$conexao->begin_transaction();
+$trava = $conexao->prepare('SELECT pg_advisory_xact_lock(?, ?)');
+$trava->bind_param('ii', $id_usuario, $id_evento);
+$trava->execute();
 
-if($resultado_evento->num_rows === 0){
-    $stmt_evento->close();
-    responder('nok', 'Evento não encontrado.');
-}
-$evento_comentado = $resultado_evento->fetch_assoc();
-$stmt_evento->close();
-if((int) $evento_comentado['futuro'] === 1){
-    responder('nok', 'Só é possível comentar depois que o evento acontecer.');
+$motivo = motivo_nao_pode_comentar($conexao, $usuario, $id_evento);
+if($motivo !== null){
+    $conexao->rollback();
+    responder('nok', $motivo);
 }
 
 $stmt = $conexao->prepare(
@@ -70,6 +68,7 @@ if(!$stmt->execute()){
 
 $id_comentario = $stmt->insert_id;
 $stmt->close();
+$conexao->commit();
 $conexao->close();
 
 responder('ok', 'Comentário adicionado com sucesso.', ['insert_id' => $id_comentario]);

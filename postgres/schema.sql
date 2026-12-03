@@ -83,6 +83,7 @@ CREATE TABLE IF NOT EXISTS avaliacao_comentario (
     id_usuario INTEGER NOT NULL,
     texto TEXT NOT NULL,
     nota SMALLINT NOT NULL,
+    editado_em TIMESTAMP(0),
     data_criacao TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,
     PRIMARY KEY (id_comentario)
 );

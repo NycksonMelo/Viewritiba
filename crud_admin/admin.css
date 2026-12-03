@@ -254,3 +254,10 @@ html[data-theme="escuro"] .btn-secondary {
 html[data-theme="escuro"] #form-categoria input, html[data-theme="escuro"] .ban-reason-form input[type="text"] {
     border: 1px solid #383c48;
 }
+/* Campos de texto da moderação no escuro */
+html[data-theme="escuro"] #form-categoria input,
+html[data-theme="escuro"] .ban-reason-form input[type="text"],
+html[data-theme="escuro"] .ban-reason-form textarea {
+    background: #1b1d24;
+    color: #eceef2;
+}
